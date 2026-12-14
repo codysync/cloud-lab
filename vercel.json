@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/", "destination": "/examples/index.html" },
+    { "source": "/camera.mjs", "destination": "/examples/camera.mjs" },
+    { "source": "/experiences.mjs", "destination": "/examples/experiences.mjs" }
+  ]
+}
